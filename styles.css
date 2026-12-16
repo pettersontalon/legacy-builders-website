@@ -1165,7 +1165,7 @@ body[data-page="approach"] .page-hero .lede { max-width: 46ch; }
   .model-card .btn { margin-top: 8px; padding: 8px 14px; font-size: 14px; }
 }
 
-/* ---------- Plans with a side view (The Pecan, The Redbud, The Magnolia) ----------
+/* ---------- Plans with a side view (The Summit, The Ridgeline, The Lone Star) ----------
    Hovering the photo slides the front view out to the left and the side view in from the right.
    Kept near the end so these win over the general photo zoom-on-hover rules. */
 .plan-feature .photo { position: relative; }
@@ -1175,7 +1175,7 @@ body[data-page="approach"] .page-hero .lede { max-width: 46ch; }
 .slot > img.img-alt, .photo > img.img-alt, .plan-feature:hover .photo > img.img-alt { transform: translateX(100%); }
 .slot:hover > img.img-front, .slot-btn:focus-visible > img.img-front, .plan-feature .photo:hover > img.img-front { transform: translateX(-100%); }
 .slot:hover > img.img-alt, .slot-btn:focus-visible > img.img-alt, .plan-feature .photo:hover > img.img-alt { transform: none; }
-/* A third photo (The Twin Oaks): after 3.5s of hovering, the second slides out and the third slides in.
+/* A third photo (The Twin Ridge): after 3.5s of hovering, the second slides out and the third slides in.
    The second photo leaves with "translate" so that move can wait while its "transform" entrance does not. */
 img.img-mid { translate: 0; }
 .slot > img.img-mid, .photo > img.img-mid { transition: transform .5s cubic-bezier(.65, 0, .35, 1), translate .5s cubic-bezier(.65, 0, .35, 1); }
